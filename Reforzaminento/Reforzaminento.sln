@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reforzaminento", "Reforzaminento.csproj", "{BDAF6AE0-A4CD-4599-9CC7-43FADC0207E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Biblioteca", "..\Biblioteca\Biblioteca.csproj", "{8A001CA1-EE7D-4B61-8A58-54F0019FEE4F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BDAF6AE0-A4CD-4599-9CC7-43FADC0207E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDAF6AE0-A4CD-4599-9CC7-43FADC0207E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDAF6AE0-A4CD-4599-9CC7-43FADC0207E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDAF6AE0-A4CD-4599-9CC7-43FADC0207E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A001CA1-EE7D-4B61-8A58-54F0019FEE4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A001CA1-EE7D-4B61-8A58-54F0019FEE4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A001CA1-EE7D-4B61-8A58-54F0019FEE4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A001CA1-EE7D-4B61-8A58-54F0019FEE4F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D99045C-EFFA-4F6E-9556-93A808C09916}
+	EndGlobalSection
+EndGlobal
